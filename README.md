@@ -3,7 +3,7 @@
 ポートフォリオ用に制作した、架空のカフェの紹介ページです。
 
 ## デモページ（公開URL）
-https://あなたのGitHubユーザー名.github.io/cafe-landing-page/
+https://mitu590.github.io/cafe-landing-page/
 
 ## 使用技術
 - HTML5
